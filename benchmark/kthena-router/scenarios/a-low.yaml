@@ -1,0 +1,17 @@
+name: a-low
+description: "Bucket A baseline — router self-overhead at low QPS"
+load:
+  qps: 10
+  concurrency: 10
+  duration_seconds: 30
+  prompt_tokens: 100
+  max_tokens: 128
+  stream: true
+backends:
+  count: 1
+  ttft_ms: 30
+  tpot_ms: 5
+  response_tokens: 20
+output:
+  format: json
+  path: results/a-low-results.json
